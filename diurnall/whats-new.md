@@ -4,6 +4,23 @@ title: What's new in Diurnall
 
 # What's new in Diurnall
 
+## 1.0.1 (1 December 2026)
+
+Fixes and small improvements.
+
+- With a Bluetooth keyboard, the key row no longer covers the tabs at the foot of the screen or sits
+  in its rounded corners. The tabs hide while you type and come back when you put the keyboard away.
+- With a Bluetooth keyboard, Command-1 to Command-5 go straight to Day Notes, Agenda, Tasks, Calendar
+  and Search.
+- Typing two spaces after a tag no longer adds a full stop that stopped the tag working, so the entry
+  stays in your Agenda and its reminder.
+- Repeating events on a day are listed in order: all-day events first, then by time.
+- The Repeating events page shows each event's tags as tag labels.
+- "All day" is now "All Day".
+- Apple's Proofread and Rewrite bar no longer appears in your notes, so your tags and times can't be
+  reworded.
+- The version shown in the app now matches the App Store.
+
 ## 1.0 (20 November 2026)
 
 The first release.
