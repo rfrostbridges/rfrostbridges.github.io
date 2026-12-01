@@ -1,0 +1,59 @@
+---
+title: Classroom Cricket privacy policy
+---
+
+# Classroom Cricket privacy policy
+
+Last changed: 1 December 2026
+
+Classroom Cricket is a dice cricket game for iPhone, made by Robert Frost-Bridges, an individual
+developer in the United Kingdom. This page says what happens to your information when you use it.
+
+## In short
+
+Classroom Cricket collects no data. It has no account, no sign-in, no advertising, no analytics and
+no tracking, and it makes no connection to the internet. Your teams and matches never leave your
+iPhone through Classroom Cricket.
+
+## Your teams and matches
+
+The teams you type in, the match being played, the finished matches kept to read again, and the
+app's settings (such as the dice sound) are kept by the app on your iPhone, and nowhere else.
+Deleting Classroom Cricket deletes them.
+
+If you back up your iPhone (to iCloud or to a computer), they are included in that backup along with
+your other apps, as with any app. That backup is made and kept by Apple or by your computer, not by
+Classroom Cricket.
+
+## Information Apple may share
+
+If you have chosen, in your iPhone's settings, to share analytics with app developers, Apple may
+give the developer crash reports and anonymous usage figures for Classroom Cricket. This is Apple's
+choice to offer and yours to make; Classroom Cricket adds nothing to it. You can change it in the
+iPhone's Settings app: Privacy & Security, Analytics & Improvements.
+
+People testing Classroom Cricket through Apple's TestFlight may send feedback through TestFlight.
+Apple then passes the feedback, with the tester's email address, to the developer. Apple's own
+privacy policy covers what Apple does: <https://www.apple.com/legal/privacy/>.
+
+## If you write to us
+
+If you email robertfb-apps@posteo.uk (the address for all of the developer's apps), your address and
+message are used only to answer you and to fix what you report. They are not shared or used for
+anything else, and are deleted when they are no longer needed for that. The mail is held by Posteo,
+an email provider in Germany. Please say the email is about Classroom Cricket.
+
+## Children
+
+Classroom Cricket collects nothing from anyone, children included.
+
+## Your rights
+
+You can ask what information the developer holds about you (normally none, or only your emails), and
+ask for it to be corrected or deleted, by writing to robertfb-apps@posteo.uk. In the United Kingdom
+you may also complain to the Information Commissioner's Office: <https://ico.org.uk/>.
+
+## Changes
+
+If this policy changes, the new version will be on this page with a new date. Classroom Cricket will
+not start collecting data without saying so here first.
