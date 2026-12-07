@@ -4,7 +4,7 @@ title: Classroom Cricket privacy policy
 
 # Classroom Cricket privacy policy
 
-Last changed: 1 December 2026
+Last changed: 7 December 2026
 
 Classroom Cricket is a dice cricket game for iPhone, made by Robert Frost-Bridges, an individual
 developer in the United Kingdom. This page says what happens to your information when you use it.
@@ -12,18 +12,25 @@ developer in the United Kingdom. This page says what happens to your information
 ## In short
 
 Classroom Cricket collects no data. It has no account, no sign-in, no advertising, no analytics and
-no tracking, and it makes no connection to the internet. Your teams and matches never leave your
-iPhone through Classroom Cricket.
+no tracking. Its only contact with the internet is through Apple's App Store, for the unlock (see
+Purchases below). Your teams and matches never leave your iPhone through Classroom Cricket.
 
 ## Your teams and matches
 
-The teams you type in, the match being played, the finished matches kept to read again, and the
-app's settings (such as the dice sound) are kept by the app on your iPhone, and nowhere else.
-Deleting Classroom Cricket deletes them.
+The teams you type in, the match being played, matches set aside, finished matches, the averages
+worked out from them, and the app's settings (such as the dice sound) are kept by the app on your
+iPhone, and nowhere else. Deleting Classroom Cricket deletes them.
 
 If you back up your iPhone (to iCloud or to a computer), they are included in that backup along with
 your other apps, as with any app. That backup is made and kept by Apple or by your computer, not by
 Classroom Cricket.
+
+## Purchases
+
+The unlock is an in-app purchase made through Apple's App Store. Apple handles the payment and your
+Apple Account. Classroom Cricket asks the App Store only whether the unlock is offered and whether
+it belongs to your Apple Account, and the developer never sees your payment details. Apple's own
+privacy policy covers what Apple does: <https://www.apple.com/legal/privacy/>.
 
 ## Information Apple may share
 
@@ -33,8 +40,7 @@ choice to offer and yours to make; Classroom Cricket adds nothing to it. You can
 iPhone's Settings app: Privacy & Security, Analytics & Improvements.
 
 People testing Classroom Cricket through Apple's TestFlight may send feedback through TestFlight.
-Apple then passes the feedback, with the tester's email address, to the developer. Apple's own
-privacy policy covers what Apple does: <https://www.apple.com/legal/privacy/>.
+Apple then passes the feedback, with the tester's email address, to the developer.
 
 ## If you write to us
 
