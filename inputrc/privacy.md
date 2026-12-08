@@ -4,7 +4,7 @@ title: Inputrc privacy policy
 
 # Inputrc privacy policy
 
-Last changed: 27 October 2026
+Last changed: 8 December 2026
 
 Inputrc is a text editor for iPhone, made by Robert Frost-Bridges, an individual developer in the
 United Kingdom. This page says what happens to your information when you use it.
@@ -22,17 +22,15 @@ Files app, under On My iPhone, Inputrc). A file you open from elsewhere, such as
 another app's folder, is edited where it lives and is not copied. If that place is synced, for
 example by iCloud, the syncing is done by that service, not by Inputrc.
 
-Unsaved text is kept on your iPhone as a draft, so that it is not lost if Inputrc is closed. Your
-settings are also kept on your iPhone. Deleting Inputrc deletes these, and the files in Inputrc's
-own folder.
+Changes are saved to your files as you work. Inputrc also keeps on your iPhone a note of which
+files were open and where you were in each, your settings, and whether the trial or unlock is yours.
+Deleting Inputrc deletes these, and the files in Inputrc's own folder.
 
 ## The clipboard
 
-Inputrc's kill ring is joined to the iPhone clipboard, as a computer's editor joins them: text you
-cut or copy in Inputrc is also put on the clipboard, and when you paste (C-y) Inputrc reads the
-clipboard, so that text copied in another app can be pasted. It reads the clipboard only when you
-paste. Inputrc's Settings, Kill ring and clipboard, Apart, keeps the two separate, and then Inputrc's commands
-leave the clipboard alone. (The iPhone's own Copy and Paste, from its menu, work as in any app.)
+Inputrc does not read the iPhone's clipboard. Its kill ring (what you cut and copy while editing)
+stays inside Inputrc. The only thing it puts on the clipboard is the support email address, when
+you tap **Copy address** in Help.
 
 ## Purchases
 

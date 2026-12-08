@@ -4,9 +4,9 @@ title: Inputrc
 
 # Inputrc
 
-A keyboard-driven text editor for iPhone, worked with Ctrl and Meta keys, with its own keyboard,
-real files in the Files app, and a one-off unlock after a free trial. No subscription, no
-advertising, no data collected.
+A text editor for iPhone, worked by keys, with Ctrl and Meta on a row above the phone's keyboard
+or on a Bluetooth keyboard. It edits your files where they are. A free trial, then a one-off unlock.
+No subscription, no advertising, no data collected.
 
 - [Support](support)
 - [Privacy policy](privacy)
