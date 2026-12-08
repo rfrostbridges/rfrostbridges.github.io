@@ -4,7 +4,7 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
-## 1.0 (date to come)
+## 1.0 (8 December 2026)
 
 The first release.
 
