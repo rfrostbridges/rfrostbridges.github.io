@@ -4,6 +4,12 @@ title: What's new in Diurnall
 
 # What's new in Diurnall
 
+## 1.0.2 (9 December 2026)
+
+One fix.
+
+- On a long note, the line you were typing could be hidden behind the keyboard. It now stays in view as you type.
+
 ## 1.0.1 (1 December 2026)
 
 Fixes and small improvements.
