@@ -4,6 +4,21 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
+## 1.0.1 (date to come)
+
+Modern Test matches, and a clearer scorebook.
+
+- Test matches (with the unlock) can now be played at a 1970s or a modern pace, chosen in New match.
+  A modern Test scores faster, wickets fall a little sooner and fewer matches are drawn. Tests
+  already under way stay 1970s.
+- In a Test, each side's innings is numbered as its own, so the side batting second starts with its
+  1st innings.
+- A Test's summary page names the pace, shows in the day by day where each innings ended (all out or
+  declared, with the score), and says which side is ahead.
+- While an innings is under way, the fall of wickets keeps to one line, so the bowling stays clear
+  of the dice. Tap it to see the whole list.
+- How to play explains the two Test paces and the fall of wickets.
+
 ## 1.0 (8 December 2026)
 
 The first release.
