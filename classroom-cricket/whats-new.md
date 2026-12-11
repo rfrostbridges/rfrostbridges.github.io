@@ -4,7 +4,7 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
-## 1.0.1 (date to come)
+## 1.0.1 (11 December 2026)
 
 Modern Test matches, and a clearer scorebook.
 
