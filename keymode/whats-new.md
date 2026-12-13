@@ -4,6 +4,13 @@ title: What's new in Keymode
 
 # What's new in Keymode
 
+## 1.0.2 (13 December 2026)
+
+- Keymode now opens on the editor, so you can look around before starting the free trial. Moving,
+  searching and selecting work straight away, and the trial panel opens the first time you try to edit.
+- The trial panel is shorter and simpler.
+- While you type a `:` command or a `/` search, the text no longer shows a second cursor, just as in Vim.
+
 ## 1.0.1 (12 November 2026)
 
 - Undo works as it does in Vim: one `u` undoes a whole command, or everything typed in one insert,
