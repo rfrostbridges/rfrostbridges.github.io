@@ -4,7 +4,7 @@ title: Inputrc privacy policy
 
 # Inputrc privacy policy
 
-Last changed: 8 December 2026
+Last changed: 13 December 2026
 
 Inputrc is a text editor for iPhone, made by Robert Frost-Bridges, an individual developer in the
 United Kingdom. This page says what happens to your information when you use it.
@@ -28,9 +28,12 @@ Deleting Inputrc deletes these, and the files in Inputrc's own folder.
 
 ## The clipboard
 
-Inputrc does not read the iPhone's clipboard. Its kill ring (what you cut and copy while editing)
-stays inside Inputrc. The only thing it puts on the clipboard is the support email address, when
-you tap **Copy address** in Help.
+What you kill or copy in Inputrc is put on the iPhone's clipboard, so that you can paste it in other
+apps; so is the support email address, when you tap **Copy address** in Help. Inputrc reads what
+another app put on the clipboard only when you yank (C-y and the commands like it), and the iPhone
+may ask you first. The text goes into what you are editing and nowhere else: Inputrc sends it to
+nobody. If you have Apple's Universal Clipboard switched on, Apple may share the clipboard with your
+other devices.
 
 ## Purchases
 

@@ -39,7 +39,8 @@ and press f; or press Esc and then f. C-x C-s means C-x, then C-s.
 **Where is the list of keys?** In Inputrc: More on the mode line, then Help, or C-h C-h.
 
 **Which languages does it know?** C, C++, Python, JavaScript, shell and CSS, chosen by the file's
-name, with syntax colouring and indenting. Anything else is plain text. Files must be UTF-8 text.
+name, with syntax colouring, indenting, comments and moving by function. Markdown files (.md) are
+coloured too, and edited as plain text. Anything else is plain text. Files must be UTF-8 text.
 
 **Can I make the text bigger?** Yes: C-x C-+ and C-x C-- change the size and C-x C-0 goes back, or
 use More, Settings, Text size. It starts from the phone's own size (Larger Text).
@@ -57,6 +58,8 @@ is and is saved back there.
 
 **Do I need to save?** Changes are saved by themselves as you work, and when you leave Inputrc.
 C-x C-s saves at once. C-x C-w writes the buffer to another file under a new name.
+Changes go into the file without being asked for, so to keep the original, save a copy with C-x C-w
+before you change anything.
 
 **What is \*scratch\*?** Inputrc's own page for notes, always there. It is the file scratch.txt in
 Inputrc's folder.
@@ -70,8 +73,10 @@ in one place at a time.
 
 **How do I close a file?** C-x k closes its buffer. The file is never deleted.
 
-**Can I copy and paste between Inputrc and other apps?** Not yet. Text you kill or copy in Inputrc
-can be yanked into any file open in Inputrc.
+**Can I copy and paste between Inputrc and other apps?** Yes. What you kill or copy in Inputrc goes
+to the iPhone's clipboard, so you can paste it elsewhere. C-y brings in what you copied in another
+app. The iPhone may ask whether to allow the paste; if you do not allow it, Inputrc says Paste not
+allowed and pastes nothing.
 
 ### Keyboards
 
@@ -99,9 +104,13 @@ After that you can still open, read, search and share your files; changing them 
 bought once. There is no subscription, and nothing is charged when the trial ends. The price is the
 one the App Store shows.
 
-**It says Read only.** The free trial has not been started, or it has ended without the unlock. Tap
-More on the mode line, then Settings, to start the trial, unlock, restore a purchase or redeem a
-code. %% at the left of the mode line also means the text cannot be changed.
+**It says Read only, or nothing I type appears.** The free trial has not been started, or it has
+ended without the unlock. Tap More on the mode line, then Settings, to start the trial, unlock,
+restore a purchase or redeem a code. %% at the left of the mode line also means the text cannot be
+changed.
+
+**I bought the unlock, but Inputrc does not show it.** In Inputrc's Settings, tap Restore Purchases,
+signed in with the Apple Account that bought it.
 
 **I have a new iPhone, or I reinstalled Inputrc.** In Inputrc's Settings, tap Restore Purchases. The
 trial and the unlock belong to your Apple Account.
