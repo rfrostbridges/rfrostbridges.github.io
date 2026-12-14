@@ -4,6 +4,20 @@ title: What's new in Diurnall
 
 # What's new in Diurnall
 
+## 1.0.3 (14 December 2026)
+
+Fixes, and some new choices.
+
+- A task you deleted or added in a day's note no longer lingers in the Tasks list, or shows under the
+  wrong name, until you restart the app.
+- New: press and hold a task in Tasks and choose Remove from Tasks. The line stays in its note and only
+  the tick box goes.
+- The repeating event page is clearer: Repeats or Once, then Days or Weeks, then Every, For (how many
+  days it lasts), First day, Remind me and Stops.
+- Two new colours, Teal and Mustard, in Settings.
+- A new Page setting, White or Cream, in Settings. Cream shows in light mode only.
+- Cascadia Code joins the choice of fonts for your notes.
+
 ## 1.0.2 (9 December 2026)
 
 One fix.
