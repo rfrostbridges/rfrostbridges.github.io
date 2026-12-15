@@ -4,6 +4,19 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
+## 1.1 (date to come)
+
+Bowling plans, for every bowler in every match.
+
+- Tap a bowler on the bowling figures to choose Attacking, Line and length or Defensive, before the
+  over or between overs.
+- Attacking brings runs and wickets faster, Defensive slower. A wicket costs about the same either
+  way, so the plan changes the pace of the game.
+- An A or D in the margin shows the choice. Each innings starts with Line and length, and matches
+  saved before carry on as they were.
+- The batter's odds now take the bowler's plan into account and, in a Test, a new ball.
+- How to play explains the plans, and shows the game's version at the foot.
+
 ## 1.0.1 (11 December 2026)
 
 Modern Test matches, and a clearer scorebook.
