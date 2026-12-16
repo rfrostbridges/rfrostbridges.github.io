@@ -36,6 +36,10 @@ players change the chances; the names never do.
 over's first ball, and choose again. After a ball has been bowled the over stands, as in real
 cricket.
 
+**How do I sort the averages?** Tap a column heading, such as Runs, Ave (the average) or W (wickets),
+to sort the table by it, and tap it again to turn the order round. When sorted by average, players
+short of the qualification (5 innings, or 10 wickets) are listed below a pencil line.
+
 **Can I stop in the middle of a match?** Yes. The match is saved after every ball and is there when
 you come back, even after the iPhone has been switched off.
 
