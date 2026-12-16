@@ -4,7 +4,7 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
-## 1.1 (date to come)
+## 1.1 (16 December 2026)
 
 Bowling plans, for every bowler in every match.
 
