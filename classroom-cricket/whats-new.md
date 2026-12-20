@@ -4,6 +4,19 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
+## 1.2 (20 December 2026)
+
+Play a whole series, and name your captains.
+
+- Series (with the unlock): in New match, choose Series for 2 to 6 matches between two sides, Tests or
+  one-day, each with its venue. It waits in Matches until you play the next one, and keeps its own
+  score and its own batting and bowling averages.
+- A captain for each of your teams. On the batting card, (c) marks the captain and † the
+  wicket-keeper.
+- Averages open sorted by average. Tap a heading to sort by it, and again to turn the order round.
+- On smaller iPhones, three-figure runs and balls no longer run together in one-day matches.
+- How to play explains series, and sorting the averages.
+
 ## 1.1 (16 December 2026)
 
 Bowling plans, for every bowler in every match.

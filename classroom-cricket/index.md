@@ -5,8 +5,8 @@ title: Classroom Cricket
 # Classroom Cricket
 
 Dice cricket for iPhone, written up ball by ball in a school exercise book. You roll for both sides;
-the rest happens in your head. One-day matches are free; a one-off unlock adds your own teams and
-five-day Test matches. No subscription, no adverts, no data collected.
+the rest happens in your head. One-day matches are free; a one-off unlock adds your own teams,
+five-day Test matches and whole series. No subscription, no adverts, no data collected.
 
 - [Support](support)
 - [Privacy policy](privacy)

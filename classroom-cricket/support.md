@@ -12,8 +12,7 @@ roll for both sides; the rest happens in your head.
 Write to **robertfb-apps@posteo.uk**. The address is the same for all of the developer's apps, so
 please say the email is about Classroom Cricket. It helps to include:
 
-- the app's version, shown in the iPhone's Settings app under General, iPhone Storage, Classroom
-  Cricket;
+- the app's version, shown at the foot of How to play, in the app's Menu;
 - your iPhone model and iOS version;
 - what you did, what you expected, and what happened instead. A screenshot helps.
 
@@ -36,22 +35,43 @@ players change the chances; the names never do.
 over's first ball, and choose again. After a ball has been bowled the over stands, as in real
 cricket.
 
-**How do I sort the averages?** Tap a column heading, such as Runs, Ave (the average) or W (wickets),
-to sort the table by it, and tap it again to turn the order round. When sorted by average, players
-short of the qualification (5 innings, or 10 wickets) are listed below a pencil line.
+**How do I choose a captain?** Once unlocked, open your team in Teams, in the Menu, and choose the
+captain beside the wicket-keeper. On the batting card, (c) marks the captain and † the
+wicket-keeper. It is for the scorecard only and makes no difference to play.
+
+**How do I sort the averages?** They open sorted by average. Tap a column heading, such as Runs, Ave
+(the average) or W (wickets), to sort the table by it, and tap it again to turn the order round. When
+sorted by average, players short of the qualification (5 innings, or 10 wickets) are listed below a
+pencil line. In a series' own averages it is 3 innings, or 5 wickets.
 
 **Can I stop in the middle of a match?** Yes. The match is saved after every ball and is there when
 you come back, even after the iPhone has been switched off.
+
+### Series
+
+**How do I play a series?** In New match, choose Series, then the two sides, 2 to 6 matches, Tests or
+one-day, and a venue for each if you like. The first match starts straight away. The series waits in
+Matches: open it to play the next match, see the score or read its averages. Series are part of the
+unlock.
+
+**Can I play something else in between?** Yes. The series waits for as long as you like, and a match
+in the middle of it can be set aside like any other.
+
+**Can I change a venue?** Yes, on the series' own page, until that match starts.
+
+**What if the series is won early?** The remaining matches can still be played, as in real cricket.
+
+**Do its matches count in the overall averages?** Yes, in both: the series' own and the overall ones.
 
 ### Free, and the unlock
 
 **What is free?** Whole one-day matches, at a 1970s or a modern pace, between Home XI and Away XI,
 with the averages they build up.
 
-**What does the unlock add?** Your own teams and players, Test matches, setting a match aside to
-start another, and reading finished matches again. It is a single purchase, not a subscription, and
-there are no adverts. Finished matches are saved even before you unlock, so they are all there to
-read once you do.
+**What does the unlock add?** Your own teams and players, Test matches, series, setting a match
+aside to start another, and reading finished matches again. It is a single purchase, not a
+subscription, and there are no adverts. Finished matches are saved even before you unlock, so they
+are all there to read once you do.
 
 **How do I restore the unlock on a new iPhone?** Menu, Unlock, then Restore purchase, signed in with
 the same Apple Account. An unlock made on another of your devices usually arrives by itself.
@@ -68,7 +88,8 @@ backup (to iCloud or a computer), as any app's are.
 your iPhone from a backup made before then brings them back.
 
 **Can I delete a match or a team?** Yes. In Matches (or, once unlocked, in Teams), swipe it to the
-left. The app asks first, as it can't be brought back.
+left. The app asks first, as it can't be brought back. Deleting a series deletes all its matches with
+it; they can't be deleted one by one.
 
 ### Other
 
