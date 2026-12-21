@@ -25,7 +25,8 @@ come from the same address.
 
 **How do I play?** Tap or flick the dice to bowl a ball. On HOWZAT, tap again and the bowling die
 gives the verdict. The book is written up as the dice stop. Menu, at the bottom right, has How to
-play, which covers the rest on one page.
+play, which covers the rest on one page. Match, at the bottom left, has the choices for the match in
+play: the batting order, declaring, the new ball and the rest.
 
 **Are the dice fair?** Every ball is rolled afresh. The app never nudges a result to make a match
 closer or a score rounder. A batter's die (Block, Normal or Hit out) and the marks you give your
@@ -35,6 +36,16 @@ players change the chances; the names never do.
 to bat or bowl. Or set who bats first yourself. In a Test the pitch wears, and wickets come sooner on
 days 4 and 5, so batting last is hardest. The toss is written in the book: on a Test's Summary page,
 and above the result in a one-day match.
+
+**How do I change the batting order?** Tap a batter yet to bat and choose Next in, to send them in
+at the next wicket: a nightwatchman, or a hitter sent in early. Sent the wrong one? Tap them again
+and choose Back to No. … to put them back in their place. Batting order…, in the Match menu, changes
+the whole order. In the first innings the side in the field has a page too, one swipe on, so their
+order can be changed before they bat. Changes are for that innings only; the next starts from the
+order in Teams.
+
+**Where have Declare and Dice sound gone?** To the Match menu, at the bottom left, with Take the new
+ball, Agree a draw and Abandon match. Menu, at the bottom right, keeps the rest.
 
 **I chose the wrong bowler.** Tap the bowler's name, written beside the partnership, before the
 over's first ball, and choose again. After a ball has been bowled the over stands, as in real
