@@ -31,6 +31,11 @@ play, which covers the rest on one page.
 closer or a score rounder. A batter's die (Block, Normal or Hit out) and the marks you give your
 players change the chances; the names never do.
 
+**How does the toss work?** In New match, tap Toss a coin: the coin picks the winner, who chooses
+to bat or bowl. Or set who bats first yourself. In a Test the pitch wears, and wickets come sooner on
+days 4 and 5, so batting last is hardest. The toss is written in the book: on a Test's Summary page,
+and above the result in a one-day match.
+
 **I chose the wrong bowler.** Tap the bowler's name, written beside the partnership, before the
 over's first ball, and choose again. After a ball has been bowled the over stands, as in real
 cricket.
