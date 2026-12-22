@@ -85,10 +85,16 @@ explains it.
 
 ### The trial and the unlock
 
-**How do the trial and the unlock work?** Every feature works for 14 days from the moment you
-start the free trial. Afterwards your files can still be opened, read, searched, copied and
-shared, and editing and saving need the unlock: a single purchase, not a subscription. Nothing is
-collected, and there are no adverts. The price is the one the App Store shows.
+**How do the trial and the unlock work?** The file scratch.txt is free for good, with every
+command: type in it and save it, before the trial, during it and afterwards. For your other files,
+every feature works for 14 days from the moment you start the free trial. Afterwards they can
+still be opened, read, searched, copied and shared, and editing and saving them need the unlock: a
+single purchase, not a subscription. Nothing is collected, and there are no adverts. The price is
+the one the App Store shows.
+
+**I deleted or renamed scratch.txt.** Type :e scratch.txt and press Return: it starts a new one,
+which is free as before. It has to be in Keymode's own folder; a file called scratch.txt in iCloud
+Drive or another app counts as any other file.
 
 **I have a new iPhone, or I reinstalled Keymode.** Open Settings in Keymode, then the trial and
 unlock panel, and tap Restore purchases. The trial and the unlock belong to your Apple Account.

@@ -4,6 +4,19 @@ title: What's new in Keymode
 
 # What's new in Keymode
 
+## 1.0.3 (22 December 2026)
+
+- `scratch.txt`, the file Keymode opens with, is now free for good. Type in it, use every command and
+  save it, with no trial and no time limit. To edit your other files, start the free 14-day trial or
+  unlock Keymode.
+- The unlock now costs less. It is still a single purchase, with no subscription.
+- `:tutor` opens a fresh copy of the starting text to practise in.
+- Once the trial starts, its panel closes and you go straight back to your text.
+- `v$` followed by `d`, `c`, `y` or `x` takes in the line break, as in Vim.
+- Replacing across all your files now keeps to the files you can edit.
+- About has a Thanks section and a link to rate Keymode. Keymode may also ask for a rating once you have
+  saved files on three different days.
+
 ## 1.0.2 (13 December 2026)
 
 - Keymode now opens on the editor, so you can look around before starting the free trial. Moving,
