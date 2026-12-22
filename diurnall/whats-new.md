@@ -4,6 +4,17 @@ title: What's new in Diurnall
 
 # What's new in Diurnall
 
+## 1.0.4 (22 December 2026)
+
+Reminders for tasks.
+
+- New: when you add a task, switch on Remind me and it rings on its due date. Choose a time, or leave it
+  to the time of day set in Settings, Reminders.
+- A task rings at exactly its time. Appointments and other entries still ring a few minutes before, as
+  set in Settings.
+- Deleting #rmdr from a note now cancels its reminder at once.
+- Help's Reminders section now starts with the three things you need to know.
+
 ## 1.0.3 (14 December 2026)
 
 Fixes, and some new choices.
