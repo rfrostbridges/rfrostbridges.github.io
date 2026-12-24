@@ -4,6 +4,20 @@ title: What's new in Diurnall
 
 # What's new in Diurnall
 
+## 1.0.5 (24 December 2026)
+
+Tidier repeating events and reminders.
+
+- Adding a repeating event: the page opens at full height with the whole calendar in view, and says in
+  words what you have chosen. If the first day has already gone, it tells you.
+- Stops no longer offers a day a year ahead. Turn it on and the calendar opens in the month the event
+  starts, with no day chosen until you pick one. The row reads Last day, or Last one starts for events of
+  more than one day.
+- Repeating events that have finished are kept together under Ended, at the foot of the list. Nothing is
+  deleted.
+- In Reminders, a repeating event's reminders show as one row with the next one; tap it to see every date
+  waiting.
+
 ## 1.0.4 (22 December 2026)
 
 Reminders for tasks.
