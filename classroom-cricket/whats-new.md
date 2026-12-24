@@ -4,6 +4,22 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
+## 1.3 (24 December 2026)
+
+Change the batting order, toss for it, and a pitch that wears.
+
+- Next in: tap a batter yet to bat and choose Next in to send them in at the next wicket, as a
+  nightwatchman or a hitter sent in early. Sent the wrong one? Tap them again and choose Back to
+  No. … to put them back.
+- Batting order…, in a new Match menu at the bottom left, changes the whole order for the innings.
+  Declare, the new ball, Agree a draw, Dice sound and Abandon match have moved there too.
+- In the first innings, the side in the field has a page of its own, one swipe on, with their
+  batting order.
+- The toss: tap Toss a coin in New match, and the winner chooses to bat or bowl.
+- In a Test the pitch now wears, so wickets come sooner on days 4 and 5 and batting last is hardest.
+  Before, the side batting second won too often.
+- Menu and Match slide away when closed.
+
 ## 1.2 (20 December 2026)
 
 Play a whole series, and name your captains.
