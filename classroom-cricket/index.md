@@ -8,6 +8,8 @@ Dice cricket for iPhone, written up ball by ball in a school exercise book. You 
 the rest happens in your head. One-day matches are free; a one-off unlock adds your own teams,
 five-day Test matches and whole series. No subscription, no adverts, no data collected.
 
+[Get Classroom Cricket on the App Store](https://apps.apple.com/app/id6841136863)
+
 - [Support](support)
 - [Privacy policy](privacy)
 - [What's new](whats-new)
