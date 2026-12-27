@@ -38,8 +38,8 @@ days 4 and 5, so batting last is hardest. The toss is written in the book: on a 
 and above the result in a one-day match.
 
 **How do I change the batting order?** Tap a batter yet to bat and choose Next in, to send them in
-at the next wicket: a nightwatchman, or a hitter sent in early. Sent the wrong one? Tap them again
-and choose Back to No. … to put them back in their place. Batting order…, in the Match menu, changes
+at the next wicket: a nightwatcher to see out the day, or a hitter sent in early. Sent the wrong one?
+Tap them again and choose Back to No. … to put them back in their place. Batting order…, in the Match menu, changes
 the whole order. In the first innings the side in the field has a page too, one swipe on, so their
 order can be changed before they bat. Changes are for that innings only; the next starts from the
 order in Teams.
