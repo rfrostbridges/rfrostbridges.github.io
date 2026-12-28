@@ -23,14 +23,15 @@ come from the same address.
 
 ### Playing
 
-**How do I play?** Tap or flick the dice to bowl a ball. On HOWZAT, tap again and the bowling die
+**How do I play?** Tap or flick the dice to bowl a ball. On HOWZAT, tap again and the bowling dice
 gives the verdict. The book is written up as the dice stop. Menu, at the bottom right, has How to
 play, which covers the rest on one page. Match, at the bottom left, has the choices for the match in
-play: the batting order, declaring, the new ball and the rest.
+play: the batting order, declaring, the match's name and the rest.
 
 **Are the dice fair?** Every ball is rolled afresh. The app never nudges a result to make a match
-closer or a score rounder. A batter's die (Block, Normal or Hit out) and the marks you give your
-players change the chances; the names never do.
+closer or a score rounder. How a batter plays (Block, Normal or Hit out), how a bowler bowls, the
+marks you give your players, a new ball, a worn pitch and the weather change the chances; the names
+never do.
 
 **How does the toss work?** In New match, tap Toss a coin: the coin picks the winner, who chooses
 to bat or bowl. Or set who bats first yourself. In a Test the pitch wears, and wickets come sooner on
@@ -39,21 +40,38 @@ and above the result in a one-day match.
 
 **How do I change the batting order?** Tap a batter yet to bat and choose Next in, to send them in
 at the next wicket: a nightwatcher to see out the day, or a hitter sent in early. Sent the wrong one?
-Tap them again and choose Back to No. … to put them back in their place. Batting order…, in the Match menu, changes
-the whole order. In the first innings the side in the field has a page too, one swipe on, so their
-order can be changed before they bat. Changes are for that innings only; the next starts from the
-order in Teams.
+Tap them again and choose Back to No. … to put them back in their place. If a batter sent in during a
+Test isn't needed that day, the app asks in the morning whether you still want them next. Batting
+order…, in the Match menu, changes the whole order. In the first innings the side in the field has a
+page too, one swipe on, so their order can be changed before they bat. Changes are for that innings
+only; the next starts from the order in Teams.
 
 **Where have Declare and Dice sound gone?** To the Match menu, at the bottom left, with Take the new
-ball, Agree a draw and Abandon match. Menu, at the bottom right, keeps the rest.
+ball, Shake hands on a draw and Abandon match. Some appear only when they can be used: a draw can be
+agreed in the last hour of a Test, for instance. Menu, at the bottom right, keeps the rest.
 
 **I chose the wrong bowler.** Tap the bowler's name, written beside the partnership, before the
 over's first ball, and choose again. After a ball has been bowled the over stands, as in real
 cricket.
 
+**How do I tell a bowler how to bowl?** Tap the bowler on the bowling figures and choose Attacking,
+Line and length or Defensive, before any ball. Attacking brings runs and wickets faster, Defensive
+slower. An A or D in the margin shows the choice.
+
+**How do I change a match's name or venue?** Match name…, in the Match menu, at any time. For a
+finished match (once unlocked), open it in Matches and tap Name. A match in a series is named by the
+series, so only its venue can be changed.
+
+**What does Close match do?** It puts a finished match away, and the exercise book is shown closed
+until you start another. The match is saved in Matches. Reading it again is part of the unlock.
+
 **How do I choose a captain?** Once unlocked, open your team in Teams, in the Menu, and choose the
 captain beside the wicket-keeper. On the batting card, (c) marks the captain and † the
 wicket-keeper. It is for the scorecard only and makes no difference to play.
+
+**Which matches are in the averages?** Tests has all your Test matches, and One-Day the one-day ones.
+If you've played one-day matches at both paces, 1970s and Modern have a table each, as the scoring is
+so different.
 
 **How do I sort the averages?** They open sorted by average. Tap a column heading, such as Runs, Ave
 (the average) or W (wickets), to sort the table by it, and tap it again to turn the order round. When
@@ -62,6 +80,31 @@ pencil line. In a series' own averages it is 3 innings, or 5 wickets.
 
 **Can I stop in the middle of a match?** Yes. The match is saved after every ball and is there when
 you come back, even after the iPhone has been switched off.
+
+### Weather, in a Test
+
+**How does the weather work?** In New match, choose Test, then Dry, Changeable or Wet: what it is like
+there at that time of year. Each morning has its own forecast. On a fine day nothing happens. On a day
+of showers or rain, tap the dice to roll for the weather before each session: PLAY loses nothing, and
+LOSE 10 loses ten overs. The ball may swing too, so wickets come a little sooner. With Weather off, no
+overs are lost.
+
+**Can lost overs be won back?** Some of them. At the end of a day that has lost overs, tap to ask the
+umpires for a late finish: PLAY 10 gives ten overs back, and BAD LIGHT gives none. They
+aren't asked if the last session was lost altogether. In a modern Test,
+overs still owed also bring an early start next day, up to 8 overs a day. In a 1970s Test there are no
+early starts, and the umpires are asked only when 20 overs or more were lost.
+
+**Why are there fewer than 90 overs today?** Rain, or the two overs taken from the day when an innings
+ends, for the changeover. The line under the partnership says how many remain ("rem").
+
+**Rain has spoilt the match. Can we still get a result?** You can forfeit an innings that hasn't
+started, to leave time for a finish: Forfeit innings…, in the Match menu.
+
+**Why has Lunch or Tea moved?** In a modern Test, half an hour of rain or more before Tea puts it back
+by half an hour, and Lunch or Tea waits up to 8 overs if nine wickets are down.
+
+**Is there weather in one-day matches?** Not at present.
 
 ### Series
 
@@ -106,6 +149,9 @@ your iPhone from a backup made before then brings them back.
 **Can I delete a match or a team?** Yes. In Matches (or, once unlocked, in Teams), swipe it to the
 left. The app asks first, as it can't be brought back. Deleting a series deletes all its matches with
 it; they can't be deleted one by one.
+
+**Why can't I change my team's players?** The team has a match in progress. Finish or abandon it
+first. The team's name can be changed at any time, and it changes in matches already played too.
 
 ### Other
 

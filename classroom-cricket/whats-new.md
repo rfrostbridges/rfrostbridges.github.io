@@ -4,6 +4,29 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
+## 1.4 (DATE TO COME)
+
+Rain stopped play. Test matches now have weather.
+
+- Weather: in New match, choose Dry, Changeable or Wet for a Test, or leave it Off. Each morning has a
+  forecast, and on a day of showers or rain you roll the weather dice before each session. Lost overs
+  may be won back with a late finish or an early start next day.
+- Test matches follow the real rules more closely: overs lost between innings, Lunch and Tea that
+  move, playing on when the finish is near, and forfeited innings to make a match of it after rain.
+  How to play explains them.
+- The page tells you more: overs left in the day, and in a one-day chase or on the last day of a
+  Test, the runs and the rate you need.
+- Change a bowler's plan before any ball, not only between overs.
+- If your nightwatcher wasn't needed, the app asks in the morning whether you still want them next in,
+  or back in their original place in the order.
+- Give a match a new name at any time, and close the book when it's over.
+- Change a team's name and it changes in all its matches.
+- Averages: choose Tests or One-Day, and under One-Day, 1970s or Modern if you've played both.
+- Fixed: the dice falling silent after Bluetooth headphones, and figures cut off on iPhones set to
+  Larger Text.
+
+Your matches and teams stay as they are.
+
 ## 1.3 (24 December 2026)
 
 Change the batting order, toss for it, and a pitch that wears.
