@@ -2,7 +2,7 @@
 title: Inputrc guide
 ---
 
-# Inputrc guide
+<h1 id="inputrc-guide" style="display: flex; align-items: center; gap: 12px"><img src="/inputrc/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Inputrc guide</span></h1>
 
 Inputrc is a text editor for iPhone, worked by keys: whatever you type goes into the text, and the
 commands are on Ctrl and Meta. It is an editor only: it does not compile, run or debug code.

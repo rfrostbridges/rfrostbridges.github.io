@@ -2,7 +2,7 @@
 title: What's new in Inputrc
 ---
 
-# What's new in Inputrc
+<h1 id="whats-new-in-inputrc" style="display: flex; align-items: center; gap: 12px"><img src="/inputrc/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Inputrc</span></h1>
 
 ## 1.0.0 (not yet released)
 

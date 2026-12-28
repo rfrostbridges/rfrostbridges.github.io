@@ -2,7 +2,7 @@
 title: What's new in Classroom Cricket
 ---
 
-# What's new in Classroom Cricket
+<h1 id="whats-new-in-classroom-cricket" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Classroom Cricket</span></h1>
 
 ## 1.4 (28 December 2026)
 

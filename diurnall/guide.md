@@ -2,7 +2,7 @@
 title: Diurnall guide
 ---
 
-# Diurnall guide
+<h1 id="diurnall-guide" style="display: flex; align-items: center; gap: 12px"><img src="/diurnall/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Diurnall guide</span></h1>
 
 Diurnall is a journal for iPhone: a plain-text note for every day, with an Agenda, tasks, a
 calendar, repeating events and reminders built from your own lines.

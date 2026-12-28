@@ -2,7 +2,7 @@
 title: What's new in Diurnall
 ---
 
-# What's new in Diurnall
+<h1 id="whats-new-in-diurnall" style="display: flex; align-items: center; gap: 12px"><img src="/diurnall/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Diurnall</span></h1>
 
 ## 1.0.5 (24 December 2026)
 

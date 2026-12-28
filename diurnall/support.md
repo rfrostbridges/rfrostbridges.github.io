@@ -2,7 +2,7 @@
 title: Diurnall contact
 ---
 
-# Diurnall: contact
+<h1 id="diurnall-contact" style="display: flex; align-items: center; gap: 12px"><img src="/diurnall/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Diurnall: contact</span></h1>
 
 Your question may already be answered in [Guide](guide).
 

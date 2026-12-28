@@ -2,7 +2,7 @@
 title: Inputrc privacy policy
 ---
 
-# Inputrc privacy policy
+<h1 id="inputrc-privacy-policy" style="display: flex; align-items: center; gap: 12px"><img src="/inputrc/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Inputrc privacy policy</span></h1>
 
 Last changed: 13 December 2026
 

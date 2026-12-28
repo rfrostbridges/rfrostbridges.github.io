@@ -2,7 +2,7 @@
 title: Keymode privacy policy
 ---
 
-# Keymode privacy policy
+<h1 id="keymode-privacy-policy" style="display: flex; align-items: center; gap: 12px"><img src="/keymode/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Keymode privacy policy</span></h1>
 
 Last changed: 19 October 2026
 
