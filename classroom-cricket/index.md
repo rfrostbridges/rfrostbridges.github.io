@@ -10,6 +10,7 @@ five-day Test matches and whole series. No subscription, no adverts, no data col
 
 [Get Classroom Cricket on the App Store](https://apps.apple.com/app/id6841136863)
 
+- [Help](help)
 - [Support](support)
 - [Privacy policy](privacy)
 - [What's new](whats-new)
