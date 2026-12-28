@@ -10,7 +10,7 @@ one-off unlock after a free trial. No subscription, no advertising, no data coll
 
 [Get Diurnall on the App Store](https://apps.apple.com/app/id6825957278)
 
+- [What's new](whats-new)
 - [Guide](guide)
 - [Contact](support)
 - [Privacy policy](privacy)
-- [What's new](whats-new)
