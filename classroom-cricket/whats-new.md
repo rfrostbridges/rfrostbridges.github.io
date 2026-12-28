@@ -6,6 +6,25 @@ title: What's new in Classroom Cricket
 
 <h1 id="whats-new-in-classroom-cricket" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Classroom Cricket</span></h1>
 
+## 1.5 (DATE TO COME)
+
+Back up your book, and bowlers who tire.
+
+- Backup: put every match, series and team into one file, and keep it in iCloud Drive, on your Mac or
+  wherever you like. Restore it on a new iPhone, or to get back a match you deleted. It only adds what
+  is missing. The line at the top of Matches says when you last backed up.
+- In a Test, a long spell now tires a bowler. (t) follows the name, with fewer appeals and more loose
+  balls until they have had a good rest, so it pays to change the bowling. Strike bowlers tire soonest.
+- Matches now looks like the rest of the book, with the dates in the margin. Finished matches have a
+  page of their own, by year, by Tests or One-Day, and by team.
+- Matches are no longer deleted by a swipe. Open the match, tap Match at the bottom left, and choose
+  Delete match….
+- Safer saving: if a match can't be saved, or a file can't be read, the app tells you, and doesn't
+  save over it.
+- Fixed: a match deleted from Matches while it was still on the page could come back.
+
+Your matches and teams stay as they are. In a Test already under way, every bowler starts fresh.
+
 ## 1.4 (28 December 2026)
 
 Rain stopped play. Test matches now have weather.
