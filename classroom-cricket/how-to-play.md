@@ -2,6 +2,8 @@
 title: How to play Classroom Cricket
 ---
 
+<p><a href="/classroom-cricket/">Classroom Cricket</a> › How to play</p>
+
 <h1 id="how-to-play-classroom-cricket" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>How to play Classroom Cricket</span></h1>
 
 Classroom Cricket is dice cricket for iPhone, written up ball by ball in a school exercise book. You

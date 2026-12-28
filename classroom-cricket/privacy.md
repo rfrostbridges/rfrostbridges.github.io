@@ -2,6 +2,8 @@
 title: Classroom Cricket privacy policy
 ---
 
+<p><a href="/classroom-cricket/">Classroom Cricket</a> › Privacy policy</p>
+
 <h1 id="classroom-cricket-privacy-policy" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Classroom Cricket privacy policy</span></h1>
 
 Last changed: 7 December 2026

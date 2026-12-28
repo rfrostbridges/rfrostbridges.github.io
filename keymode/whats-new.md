@@ -2,6 +2,8 @@
 title: What's new in Keymode
 ---
 
+<p><a href="/keymode/">Keymode</a> › What’s new</p>
+
 <h1 id="whats-new-in-keymode" style="display: flex; align-items: center; gap: 12px"><img src="/keymode/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Keymode</span></h1>
 
 ## 1.0.3 (22 December 2026)

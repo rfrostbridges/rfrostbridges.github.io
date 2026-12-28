@@ -2,6 +2,8 @@
 title: Inputrc commands
 ---
 
+<p><a href="/inputrc/">Inputrc</a> › Commands</p>
+
 <h1 id="inputrc-commands" style="display: flex; align-items: center; gap: 12px"><img src="/inputrc/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Inputrc commands</span></h1>
 
 The keys and commands in Inputrc 1.0.0, as its own Help lists them. For other questions, see the [Guide](guide).

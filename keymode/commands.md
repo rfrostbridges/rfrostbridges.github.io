@@ -2,6 +2,8 @@
 title: Keymode commands
 ---
 
+<p><a href="/keymode/">Keymode</a> › Commands</p>
+
 <h1 id="keymode-commands" style="display: flex; align-items: center; gap: 12px"><img src="/keymode/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Keymode commands</span></h1>
 
 The commands in Keymode 1.0.3, as its own Help lists them. For other questions, see the [Guide](guide).

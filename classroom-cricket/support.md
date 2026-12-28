@@ -2,6 +2,8 @@
 title: Classroom Cricket contact
 ---
 
+<p><a href="/classroom-cricket/">Classroom Cricket</a> › Contact</p>
+
 <h1 id="classroom-cricket-contact" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>Classroom Cricket: contact</span></h1>
 
 Your question may already be answered in [How to play](how-to-play).
