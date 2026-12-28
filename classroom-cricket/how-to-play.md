@@ -48,9 +48,19 @@ slower. An A or D in the margin shows the choice.
 
 **What does (t) after a bowler's name mean?** They are tiring. In a Test, a long spell tires a bowler:
 there are fewer appeals and more loose balls until they have had a good rest. Strike bowlers tire
-soonest, after about eight overs. Taking them off for an over or two isn't enough, but Lunch and Tea
+soonest, after about eight overs, and spinners last about twice as long. Taking them off for an over or two isn't enough, but Lunch and Tea
 help a good deal, and a night brings everyone back fresh. Tap the bowler's name before an over to
 make a change. Nobody tires in a one-day match.
+
+**What is the difference between pace and spin?** In a Test, spinners bowl much longer spells and get
+the most from a worn pitch, late in the match, but a new ball or cloud helps only pace. In every match
+their wickets fall differently: spinners get batters stumped, which pace hardly ever does, and fewer
+caught behind. When you choose a bowler, the list says who bowls spin.
+
+**How do I choose pace or spin?** Once unlocked, open your team in Teams, in the Menu, and tap Pace
+under the player's name. Everyone starts as pace, so mark your spinners or you'll hardly see a
+stumping. Home XI and Away XI have one spinner each, at No. 8, if you have never saved a team. If your
+team has a match in progress, finish it first.
 
 **How do I change a match's name or venue?** Match name…, in the Match menu, at any time. For a
 finished match (once unlocked), open it in Matches and tap Match, at the bottom left. A match in a
