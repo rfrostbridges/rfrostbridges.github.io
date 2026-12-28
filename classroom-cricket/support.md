@@ -69,9 +69,8 @@ until you start another. The match is saved in Matches. Reading it again is part
 captain beside the wicket-keeper. On the batting card, (c) marks the captain and † the
 wicket-keeper. It is for the scorecard only and makes no difference to play.
 
-**Which matches are in the averages?** Tests has all your Test matches, and One-Day the one-day ones.
-If you've played one-day matches at both paces, 1970s and Modern have a table each, as the scoring is
-so different.
+**Which matches are in the averages?** All of them, finished or in progress. Tests and one-day matches
+have separate tables, and so do 1970s and modern one-day matches, because the scoring is so different.
 
 **How do I sort the averages?** They open sorted by average. Tap a column heading, such as Runs, Ave
 (the average) or W (wickets), to sort the table by it, and tap it again to turn the order round. When
