@@ -1,0 +1,2 @@
+{% assign app = page.url | split: "/" %}{% assign app = app[1] %}
+{% if app == "keymode" or app == "inputrc" or app == "diurnall" or app == "classroom-cricket" %}<link rel="icon" type="image/png" href="/{{ app }}/icon.png">{% endif %}
