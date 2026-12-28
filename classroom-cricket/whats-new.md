@@ -4,7 +4,7 @@ title: What's new in Classroom Cricket
 
 # What's new in Classroom Cricket
 
-## 1.4 (DATE TO COME)
+## 1.4 (28 December 2026)
 
 Rain stopped play. Test matches now have weather.
 
