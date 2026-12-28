@@ -1,12 +1,10 @@
 ---
-title: Keymode support
+title: Keymode contact
 ---
 
-# Keymode support
+# Keymode: contact
 
-Your question may already be answered in [Help](help).
-
-## Contact
+Your question may already be answered in [Guide](guide).
 
 The easiest way is from Keymode itself: open Help, and at the end tap **Get help or report a
 problem**. It opens an email to robertfb-apps@posteo.uk with a few questions to answer, and Keymode's

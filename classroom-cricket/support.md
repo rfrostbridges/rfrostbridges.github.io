@@ -1,12 +1,10 @@
 ---
-title: Classroom Cricket support
+title: Classroom Cricket contact
 ---
 
-# Classroom Cricket support
+# Classroom Cricket: contact
 
-Your question may already be answered in [Help](help).
-
-## Contact
+Your question may already be answered in [How to play](how-to-play).
 
 Write to **robertfb-apps@posteo.uk**. The address is the same for all of the developer's apps, so
 please say the email is about Classroom Cricket. It helps to include:

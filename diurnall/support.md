@@ -1,12 +1,10 @@
 ---
-title: Diurnall support
+title: Diurnall contact
 ---
 
-# Diurnall support
+# Diurnall: contact
 
-Your question may already be answered in [Help](help).
-
-## Contact
+Your question may already be answered in [Guide](guide).
 
 Write to **robertfb-apps@posteo.uk**. The address is the same for all of the developer's apps, so
 please say the email is about Diurnall. It helps to include:

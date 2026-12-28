@@ -1,11 +1,13 @@
 ---
-title: Inputrc help
+title: Inputrc guide
 ---
 
-# Inputrc help
+# Inputrc guide
 
 Inputrc is a text editor for iPhone, worked by keys: whatever you type goes into the text, and the
 commands are on Ctrl and Meta. It is an editor only: it does not compile, run or debug code.
+
+Answers to common questions. For the keys and commands, see the [full list](commands).
 
 ## What Inputrc is
 
@@ -100,4 +102,4 @@ trial and the unlock belong to your Apple Account.
 
 ## Still stuck?
 
-See [Support](support) for how to get in touch.
+See [Contact](support) for how to get in touch.

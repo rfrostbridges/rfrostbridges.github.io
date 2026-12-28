@@ -1,8 +1,8 @@
 ---
-title: Classroom Cricket help
+title: How to play Classroom Cricket
 ---
 
-# Classroom Cricket help
+# How to play Classroom Cricket
 
 Classroom Cricket is dice cricket for iPhone, written up ball by ball in a school exercise book. You
 roll for both sides; the rest happens in your head.
@@ -150,4 +150,4 @@ and the scorecard reads a line at a time.
 
 ## Still stuck?
 
-See [Support](support) for how to get in touch.
+See [Contact](support) for how to get in touch.

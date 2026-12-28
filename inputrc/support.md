@@ -1,12 +1,10 @@
 ---
-title: Inputrc support
+title: Inputrc contact
 ---
 
-# Inputrc support
+# Inputrc: contact
 
-Your question may already be answered in [Help](help).
-
-## Contact
+Your question may already be answered in [Guide](guide).
 
 The easiest way is from Inputrc itself: tap **More** on the mode line, then **Help**, and at the end
 tap **Get help or report a problem**. It opens an email to robertfb-apps@posteo.uk with a few

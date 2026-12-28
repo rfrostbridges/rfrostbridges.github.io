@@ -1,11 +1,13 @@
 ---
-title: Keymode help
+title: Keymode guide
 ---
 
-# Keymode help
+# Keymode guide
 
 Keymode (on the App Store as "Keymode: Vim-Style Editor") is a keyboard-driven, vim-style text
 editor for iPhone. It is an editor only: it does not compile, run or debug code.
+
+Answers to common questions. For the commands, see the [full list](commands).
 
 ## What Keymode is
 
@@ -86,4 +88,4 @@ unlock panel, and tap Restore purchases. The trial and the unlock belong to your
 
 ## Still stuck?
 
-See [Support](support) for how to get in touch.
+See [Contact](support) for how to get in touch.

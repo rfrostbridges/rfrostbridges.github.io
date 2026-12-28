@@ -1,8 +1,8 @@
 ---
-title: Diurnall help
+title: Diurnall guide
 ---
 
-# Diurnall help
+# Diurnall guide
 
 Diurnall is a journal for iPhone: a plain-text note for every day, with an Agenda, tasks, a
 calendar, repeating events and reminders built from your own lines.
@@ -26,6 +26,35 @@ Settings, Notes folder, and everything comes back. Settings, Backup, makes a zip
 to keep elsewhere, and Settings reminds you if you have not backed up for a month.
 
 **Does Diurnall sync between devices by itself?** No. Use a folder kept by a service that syncs, such as iCloud Drive, for that.
+
+## The key row
+
+<p>The keys above the keyboard in Diurnall 1.0.5, as its own Help lists them.</p>
+
+<table>
+<tr><td><strong>Undo</strong></td><td>Takes back the last change.</td></tr>
+<tr><td><strong>Preview (the eye)</strong></td><td>Shows the note tidied for reading. Tick a task there to mark it done. Edit goes back.</td></tr>
+<tr><td><strong>Tag</strong></td><td>Turns the key row into your tags, with a tick and bold beside each one the line has. Choose a tag to add it, written at the end of the line, or to take it off. The row stays until you press the arrow at its left, so you can choose several. No tag takes them all off. On a task, Tag offers Urgent.</td></tr>
+<tr><td><strong>[ ]</strong></td><td>Makes the line a task, or a plain line again.</td></tr>
+<tr><td><strong>The clock</strong></td><td>Writes the date and the time at the cursor.</td></tr>
+<tr><td><strong>M</strong></td><td>Swaps the keyboard for a grid of the other keys, as tall as the keyboard, so the note stays in view. Press M again for the letters. The grid is described below.</td></tr>
+<tr><td><strong>Return</strong></td><td>After a task, a bullet or a numbered line, Return starts the next one. Return again on the empty one ends the list.</td></tr>
+<tr><td><strong>The keyboard key</strong></td><td>At the right, puts the keyboard away. While you type in a note the tabs at the foot (Day Notes, Agenda and the rest) are hidden; they come back when the keyboard goes away, or with a tap outside the note.</td></tr>
+<tr><td><strong>With a Bluetooth keyboard</strong></td><td>The key row sits at the foot of the screen. Command+1 to Command+5 go to Day Notes, Agenda, Tasks, Calendar and Search, even while typing.</td></tr>
+</table>
+
+<p><strong>The M grid</strong></p>
+
+<table>
+<tr><td><strong>Redo</strong></td><td>Puts back a change you undid.</td></tr>
+<tr><td><strong>H1, H2, H3, H…</strong></td><td>Make the line a heading of that level; H… offers levels 1 to 6.</td></tr>
+<tr><td><strong>B, I, S, `</strong></td><td>Bold, italic, strikethrough and code: marks round the chosen words, or either side of the cursor.</td></tr>
+<tr><td><strong>Link</strong></td><td>Writes a link and leaves the cursor where the address goes.</td></tr>
+<tr><td><strong>Bullet, numbered, quote, divider, code block</strong></td><td>Each acts on the line, and again takes it off.</td></tr>
+<tr><td><strong>Indent keys</strong></td><td>Two keys that indent the line with a tab or take a tab off.</td></tr>
+<tr><td><strong>Due</strong></td><td>On a task, sets its due date (see Tasks).</td></tr>
+<tr><td><strong>- # [ ] *</strong></td><td>The marks themselves. [ and * type a pair and leave the cursor between, or put the pair round the chosen words; * pressed again between its pair makes it bold; ] steps over a ] already there.</td></tr>
+</table>
 
 ## Tags, tasks and the Agenda
 
@@ -64,4 +93,4 @@ purchase, not a subscription. Restore purchases is on the purchase screen and in
 
 ## Still stuck?
 
-See [Support](support) for how to get in touch.
+See [Contact](support) for how to get in touch.

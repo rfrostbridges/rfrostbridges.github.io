@@ -12,7 +12,8 @@ Keymode was called Modus until 17 October 2026.
 
 [Get Keymode on the App Store](https://apps.apple.com/app/id6822481421)
 
-- [Help](help)
-- [Support](support)
+- [Guide](guide)
+- [Commands](commands)
+- [Contact](support)
 - [Privacy policy](privacy)
 - [What's new](whats-new)
