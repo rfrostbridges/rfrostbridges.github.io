@@ -89,6 +89,15 @@ pencil line. In a series' own averages it is 3 innings, or 5 wickets.
 **Can I stop in the middle of a match?** Yes. The match is saved after every ball and is there when
 you come back, even after the iPhone has been switched off.
 
+**Can I start another match before this one is finished?** Yes. When you tap Start in New match, the app
+asks what to do with the unfinished one. Carry on with it takes you straight back to it. Set it aside
+keeps it in Matches, to carry on with later; that is part of the unlock. Abandon it and start throws it
+away for good, so in the free game play a match to the end if you want it kept.
+
+**Can I have the score the other way round?** Yes. Tap Score in the Match menu, at the bottom left, and 83
+for 4 becomes 4 for 83, as they say in Australia, wherever a score is written. Tap it again to change it
+back. An iPhone with its region set to Australia starts with 4 for 83. It makes no difference to play.
+
 ## Weather, in a Test
 
 **How does the weather work?** In New match, choose Test, then Dry, Changeable or Wet: what it is like
