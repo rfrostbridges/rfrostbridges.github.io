@@ -46,7 +46,7 @@ cricket.
 Line and length or Defensive, before any ball. Attacking brings runs and wickets faster, Defensive
 slower. An A or D in the margin shows the choice.
 
-**What does (t) after a bowler's name mean?** They are tiring. In a Test, a long spell tires a bowler:
+**What does a small t beside a bowler mean?** They are tiring. In a Test, a long spell tires a bowler:
 there are fewer appeals and more loose balls until they have had a good rest. Strike bowlers tire
 soonest, after about eight overs, and spinners last about twice as long. Taking them off for an over or two isn't enough, but Lunch and Tea
 help a good deal, and a night brings everyone back fresh. Tap the bowler's name before an over to

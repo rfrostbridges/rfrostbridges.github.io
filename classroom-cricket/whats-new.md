@@ -13,7 +13,7 @@ Back up your book, bowlers who tire, and spin.
 - Backup: put every match, series and team into one file, and keep it in iCloud Drive, on your Mac or
   wherever you like. Restore it on a new iPhone, or to get back a match you deleted. It only adds what
   is missing. The line at the top of Matches says when you last backed up.
-- In a Test, a long spell now tires a bowler. (t) follows the name, with fewer appeals and more loose
+- In a Test, a long spell now tires a bowler, shown by a small t in the margin: fewer appeals and more loose
   balls until they have had a good rest, so it pays to change the bowling. Strike bowlers tire soonest.
 - Pace or spin: give a bowler a mark in Teams, then choose one. In a Test, spinners bowl much longer spells and
   get the most from a worn pitch, but a new ball or cloud helps only pace. Spinners get batters stumped,
