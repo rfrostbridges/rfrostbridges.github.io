@@ -20,7 +20,7 @@ Back up your book, bowlers who tire, and spin.
   which pace hardly ever does. Your players all start as pace, so mark your spinners.
 - Batters with no bowling mark no longer bowl better than Part-timers.
 - The odds shown for batters and bowlers now count the worn pitch.
-- Matches now looks like the rest of the book, with the dates in the margin. Finished matches have a
+- New match and Matches now look like the rest of the book, with the dates of matches in the margin. Finished matches have a
   page of their own, by year, by Tests or One-Day, and by team.
 - Matches are no longer deleted by a swipe. Open the match, tap Match at the bottom left, and choose
   Delete match….
