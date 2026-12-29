@@ -57,10 +57,15 @@ the most from a worn pitch, late in the match, but a new ball or cloud helps onl
 their wickets fall differently: spinners get batters stumped, which pace hardly ever does, and fewer
 caught behind. When you choose a bowler, the list says who bowls spin.
 
-**How do I choose pace or spin?** Once unlocked, open your team in Teams, in the Menu, and tap Pace
-under the player's name. Everyone starts as pace, so mark your spinners or you'll hardly see a
-stumping. Home XI and Away XI have one spinner each, at No. 8, if you have never saved a team. If your
-team has a match in progress, finish it first.
+**How do I choose pace or spin?** Once unlocked, open your team in Teams, in the Menu. Give the player a
+bowling mark (Strike, Good or Part-timer), then tap Pace beside it; a Part-timer has Medium pace or
+Spin. Everyone starts as pace, so mark your spinners or you'll hardly see a stumping. Home XI and Away
+XI have a Good spinner each, at No. 8, if you have never saved a team. If your team has a match in
+progress, finish it first.
+
+**How well does a player with no bowling mark bowl?** An All-rounder or a Tail-ender with no mark is an
+ordinary bowler: not as good as a Good one, but better than a Part-timer. A Batter with no mark is worse
+than a Part-timer, so if one of your batters bowls a bit, mark them as a Part-timer.
 
 **How do I change a match's name or venue?** Match name…, in the Match menu, at any time. For a
 finished match (once unlocked), open it in Matches and tap Match, at the bottom left. A match in a

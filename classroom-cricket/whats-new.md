@@ -15,9 +15,10 @@ Back up your book, bowlers who tire, and spin.
   is missing. The line at the top of Matches says when you last backed up.
 - In a Test, a long spell now tires a bowler. (t) follows the name, with fewer appeals and more loose
   balls until they have had a good rest, so it pays to change the bowling. Strike bowlers tire soonest.
-- Pace or spin: choose one for each player, in Teams. In a Test, spinners bowl much longer spells and
+- Pace or spin: give a bowler a mark in Teams, then choose one. In a Test, spinners bowl much longer spells and
   get the most from a worn pitch, but a new ball or cloud helps only pace. Spinners get batters stumped,
   which pace hardly ever does. Your players all start as pace, so mark your spinners.
+- Batters with no bowling mark no longer bowl better than Part-timers.
 - The odds shown for batters and bowlers now count the worn pitch.
 - Matches now looks like the rest of the book, with the dates in the margin. Finished matches have a
   page of their own, by year, by Tests or One-Day, and by team.
