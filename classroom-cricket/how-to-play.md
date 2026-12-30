@@ -81,6 +81,12 @@ wicket-keeper. It is for the scorecard only and makes no difference to play.
 **Which matches are in the averages?** All of them, finished or in progress. Tests and one-day matches
 have separate tables, and so do 1970s and modern one-day matches, because the scoring is so different.
 
+**Can a player turn out for more than one team?** Yes. Averages goes by the name, so A. Cook of Essex and
+A. Cook of England are one player, with one set of figures. It also means that two different players both
+called Cook would share theirs, so give each an initial: A. Cook and N. Cook. Capitals, spaces and full
+stops make no difference. It's best done before they play, as a new name counts only from the next match
+you start.
+
 **How do I sort the averages?** They open sorted by average. Tap a column heading, such as Runs, Ave
 (the average) or W (wickets), to sort the table by it, and tap it again to turn the order round. When
 sorted by average, players short of the qualification (5 innings, or 10 wickets) are listed below a
