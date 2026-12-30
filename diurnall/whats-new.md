@@ -6,6 +6,18 @@ title: What's new in Diurnall
 
 <h1 id="whats-new-in-diurnall" style="display: flex; align-items: center; gap: 12px"><img src="/diurnall/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Diurnall</span></h1>
 
+## 1.0.6 (30 December 2026)
+
+Easier to add repeating events and reminders.
+
+- Adding a repeating event is now the + at the top of Repeating Events, so a long list no longer pushes
+  it off the screen.
+- New: a + in Reminders. Say what needs doing and pick a day and time. It is written into today's note
+  as a task, and stays in Tasks until you tick it. A time typed in the words, such as "5pm Ring the
+  garage", sets the time.
+- Remove from Tasks now takes the reminder away too. Before, the line left in the note could still ring.
+- Reminders has an (i) that opens its part of Help.
+
 ## 1.0.5 (24 December 2026)
 
 Tidier repeating events and reminders.

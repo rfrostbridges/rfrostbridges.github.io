@@ -31,7 +31,7 @@ to keep elsewhere, and Settings reminds you if you have not backed up for a mont
 
 ## The key row
 
-<p>The keys above the keyboard in Diurnall 1.0.5, as its own Help lists them.</p>
+<p>The keys above the keyboard in Diurnall 1.0.6, as its own Help lists them.</p>
 
 <table>
 <tr><td><strong>Undo</strong></td><td>Takes back the last change.</td></tr>
@@ -72,14 +72,18 @@ Tick it in the note, in Tasks, or in Preview. A due date is written at the end o
 ## Repeating events and reminders
 
 **What are repeating events?** Events that repeat every so many days or weeks, or happen once over
-several days, set up from the menu, Repeating events. They show in the Agenda and Calendar and are
-never written into your notes, so Search does not find them.
+several days, set up from the menu, Repeating Events, with the + at the top. They show in the Agenda
+and Calendar and are never written into your notes, so Search does not find them.
 
 **How do reminders work?** Turn on Remind me in Settings. A line with the Reminder tag and a time
 at the start, such as "10am Dentist #rmdr", rings before it; a line with the tag and no time rings
 at the time of day set in Settings. Reminders are notifications on your iPhone and need its
 permission; if the iPhone's Settings app has Diurnall's notifications or sounds off, they will be
 silent.
+
+**How do I add a reminder?** Open the menu, Reminders, and press the + at the top. It becomes a task
+in today's note and rings at the time you choose. For an appointment, write it in its day's note with
+the Reminder tag; it rings a few minutes before.
 
 ## Trial and unlock
 
