@@ -6,6 +6,34 @@ title: What's new in Classroom Cricket
 
 <h1 id="whats-new-in-classroom-cricket" style="display: flex; align-items: center; gap: 12px"><img src="/classroom-cricket/icon.png" width="48" height="48" alt="" style="flex: none; border-radius: 11px"><span>What’s new in Classroom Cricket</span></h1>
 
+## 1.5 (31 December 2026)
+
+Back up your book, bowlers who tire, and spin.
+
+- Backup: put every match, series and team into one file, and keep it in iCloud Drive, on your Mac or
+  wherever you like. Restore it on a new iPhone, or to get back a match you deleted. It only adds what
+  is missing. The line at the top of Matches says when you last backed up.
+- In a Test, a long spell now tires a bowler, shown by a small t in the margin: fewer appeals and more loose
+  balls until they have had a good rest, so it pays to change the bowling. Strike bowlers tire soonest.
+- Pace or spin: give a bowler a mark in Teams, then choose one. In a Test, spinners bowl much longer spells and
+  get the most from a worn pitch, but a new ball or cloud helps only pace. Spinners get batters stumped,
+  which pace hardly ever does. Your players all start as pace, so mark your spinners.
+- 83 for 4, or 4 for 83 as they say in Australia? Tap Score in the Match menu to turn it round. An iPhone
+  with its region set to Australia starts with 4 for 83.
+- Starting a match with another unfinished? The question now offers Carry on with it, which takes you
+  back to your match.
+- Batters with no bowling mark no longer bowl better than Part-timers.
+- The odds shown for batters and bowlers now count the worn pitch.
+- New match and Matches now look like the rest of the book, with the dates of matches in the margin. Finished matches have a
+  page of their own, by year, by Tests or One-Day, and by team.
+- Matches are no longer deleted by a swipe. Open the match, tap Match at the bottom left, and choose
+  Delete match….
+- Safer saving: if a match can't be saved, or a file can't be read, the app tells you, and doesn't
+  save over it.
+- Fixed: a match deleted from Matches while it was still on the page could come back.
+
+Your matches and teams stay as they are. In a Test already under way, every bowler starts fresh.
+
 ## 1.4 (28 December 2026)
 
 Rain stopped play. Test matches now have weather.
